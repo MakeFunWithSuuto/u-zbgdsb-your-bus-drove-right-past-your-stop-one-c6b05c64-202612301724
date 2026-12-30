@@ -4,8 +4,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 EXCUSE = (
-    "Sorry I blew past your stop while you waved, but my driver just hit the good part "
-    "of a voice note from his ex, and my air brakes are too loud to interrupt."
+    "Sorry I blew past your stop while you waved, but my driver had his ex's voice "
+    "note on speaker and my air brakes would've drowned out who got the dog."
 )
 
 
